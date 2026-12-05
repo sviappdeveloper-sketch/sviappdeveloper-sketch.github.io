@@ -5,8 +5,11 @@ Svi App Developer'ın sitesi. Alan adı: sviapp.com (CNAME). Ana sayfa `index.ht
 ## Son işlemler
 - 2026-12-05: Svi App Developer logosu siteye işlendi: ana sayfa başlığında logo, `favicon.ico`, `favicon-16x16.png`, `favicon-32x32.png`, `apple-touch-icon.png`, `site.webmanifest`, `img/` altında `svi-logo.png` (şeffaf), `svi-logo-256.png`, `icon-192.png`, `icon-512.png`, `og-image-1200x630.png` (link önizlemesi). Küçük boyutlar (favicon, apple-touch) `</>` işareti çıkarılmış sade S sürümüdür.
 
+- 2026-12-05: Play Console geliştirici adı "svi.app developer" → "Svi App Developer" olarak değiştirildi (Google incelemesinde). Geliştirici sayfası (Hesap ayrıntıları > Google Play geliştirici profili): ikon `img/play/play-gelistirici-ikonu-512.png`, kapak `img/play/play-kapak-4096x2304.jpg` (1 MB sınırı nedeniyle JPEG), web sitesi https://sviapp.com, öne çıkan uygulama Hatim Kardeşim, en-US promosyon metni eklendi.
+
 ## Bekleyen işler
-- Logo: Play Console geliştirici sayfası (512 ikon + 4096×2304 kapak), Instagram (sviapp.developer), Meta Business Suite, X profil görselleri.
+- Logo: Instagram (sviapp.developer), Meta Business Suite, X profil görselleri (kullanıcı yapacak; `img/instagram-profil-1080.png`).
+- Play geliştirici adı incelemesinin onaylandığını kontrol et.
 
 ## Çalışma kuralları
 - Geliştirici adı her yerde tam olarak "Svi App Developer" yazılır.
