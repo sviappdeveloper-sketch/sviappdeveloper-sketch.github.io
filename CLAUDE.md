@@ -3,6 +3,7 @@
 Svi App Developer'ın sitesi. Alan adı: sviapp.com (CNAME). Ana sayfa `index.html`, her uygulamanın klasörü kendi destek/gizlilik sayfalarını tutar.
 
 ## Son işlemler
+- 2026-12-06: `bulmaca-sayfasi/hesap-silme.html` eklendi (e-posta girişi nedeniyle Play'in istediği hesap silme sayfası), destek sayfasından bağlandı.
 - 2026-12-05: `bulmaca-sayfasi/inceleme-videosu.mp4` (App Store inceleme ekran kaydı) eklendi; `bulmaca-sayfasi/gizlilik.html`'e Apple ile giriş ve e-posta ile giriş (Firebase Authentication, hesap silme) bölümleri eklendi.
 - 2026-12-05: Svi App Developer logosu siteye işlendi: ana sayfa başlığında logo, `favicon.ico`, `favicon-16x16.png`, `favicon-32x32.png`, `apple-touch-icon.png`, `site.webmanifest`, `img/` altında `svi-logo.png` (şeffaf), `svi-logo-256.png`, `icon-192.png`, `icon-512.png`, `og-image-1200x630.png` (link önizlemesi). Küçük boyutlar (favicon, apple-touch) `</>` işareti çıkarılmış sade S sürümüdür.
 
