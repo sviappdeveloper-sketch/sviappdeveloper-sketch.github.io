@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oyun Kutusu · Odaya katıl</title>
+<style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:520px;margin:0 auto;padding:32px 20px 60px;line-height:1.6;color:#2b2420;background:#f4f1ea;text-align:center}h1{font-size:26px;color:#b5473b;margin-bottom:4px}.kod{font-size:44px;font-weight:800;letter-spacing:6px;background:#fffaf0;border:2px solid #2b2420;border-radius:14px;box-shadow:3px 3px 0 #2b2420;padding:14px 10px;margin:18px 0 10px}button{font:inherit;font-weight:700;background:#c4622a;color:#fff;border:0;border-radius:10px;padding:10px 22px}ol{text-align:left;margin:24px auto;max-width:380px}a{color:#b5473b}small{color:#6a5b4c}</style>
+</head>
+<body>
+<h1>Oyun Kutusu</h1>
+<p>Bir arkadaşın seni oyun odasına çağırıyor!</p>
+<div class="kod" id="kod">—</div>
+<button id="kopya" type="button">Kodu kopyala</button>
+<ol>
+<li>Telefonunda <b>Oyun Kutusu</b> uygulamasını aç.</li>
+<li>Ana menüde <b>Arkadaşınla oyna</b>ya dokun.</li>
+<li>İsmini yaz, kodu girip <b>Katıl</b>a bas.</li>
+</ol>
+<p>Uygulama yüklü değilse: <a href="https://play.google.com/store/apps/details?id=com.sviapp.oyunkutusu">Google Play</a></p>
+<p><small>Svi App Developer · <a href="https://sviapp.com">sviapp.com</a> · <a href="gizlilik.html">Gizlilik</a></small></p>
+<script>
+(function(){var k=(new URLSearchParams(location.search).get('kod')||'').replace(/[^A-Za-z0-9]/g,'').toUpperCase().slice(0,12);var el=document.getElementById('kod');if(k)el.textContent=k;var b=document.getElementById('kopya');if(!k){b.style.display='none';return}b.onclick=function(){var done=function(){b.textContent='Kopyalandı ✓'};if(navigator.clipboard)navigator.clipboard.writeText(k).then(done,done);else done()};})();
+</script>
+</body>
+</html>

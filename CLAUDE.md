@@ -3,6 +3,7 @@
 Svi App Developer'ın sitesi. Alan adı: sviapp.com (CNAME). Ana sayfa `index.html`, her uygulamanın klasörü kendi destek/gizlilik sayfalarını tutar.
 
 ## Son işlemler
+- 2026-12-09: Oyun Kutusu oda paylaşım bağlantısı (sviapp.com/oyun-kutusu/oda/KOD) 404 veriyordu: kök `404.html` bu yolu `oyun-kutusu/oda.html?kod=KOD` sayfasına yönlendiriyor (kod, kopyala düğmesi, katılma adımları).
 - 2026-12-07: Gemini işçi düzeni kuruldu: `AGENTS.md`, `GEMINI.md`, `docs/ARCHITECTURE.md` eklendi. Claude mimar; işler `gemini-task` etiketli issue olarak (İngilizce) açılır, Gemini/Jules `gemini/` ile başlayan dalda PR açar, Claude inceler, kullanıcı birleştirir. Mimari değişince `docs/ARCHITECTURE.md` de güncellenir.
 - 2026-12-06: `bulmaca-sayfasi/inceleme-videosu-hesap.mp4` eklendi (App Store için 2. kayıt: Apple ile giriş, e-posta hesap açma/giriş/silme).
 - 2026-12-06: `bulmaca-sayfasi/hesap-silme.html` eklendi (e-posta girişi nedeniyle Play'in istediği hesap silme sayfası), destek sayfasından bağlandı.
