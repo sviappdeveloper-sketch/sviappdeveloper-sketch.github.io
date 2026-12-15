@@ -3,6 +3,7 @@
 Svi App Developer'ın sitesi. Alan adı: sviapp.com (CNAME). Ana sayfa `index.html`, her uygulamanın klasörü kendi destek/gizlilik sayfalarını tutar.
 
 ## Son işlemler
+- 2026-12-15: `volley-clash/volley-clash.apk` eklendi (sviapp.com/volley-clash/volley-clash.apk): Volley Clash'in telefona doğrudan inen test APK'sı (64 bit Android). Kaynak: gizli volley-clash deposu, CI'nin apk dalı. Yeni sürümde aynı yola yazılır.
 - 2026-12-14: Ana sayfada Hafız Kardeşim satırına Google Play bağlantısı eklendi (com.sviapp.hafiz_kardesim, üretimde yayında).
 - 2026-12-14: `hafiz-kardesim/indir/` eklendi (sviapp.com/hafiz-kardesim/indir/): telefona göre Play Store (com.sviapp.hafiz_kardesim) veya App Store (id6836739399) sayfasına yönlendirir; masaüstünde iki buton gösterir. Meta reklamlarında tek link olarak kullanılıyor.
 - 2026-12-09: Oyun Kutusu oda paylaşım bağlantısı (sviapp.com/oyun-kutusu/oda/KOD) 404 veriyordu: kök `404.html` bu yolu `oyun-kutusu/oda.html?kod=KOD` sayfasına yönlendiriyor (kod, kopyala düğmesi, katılma adımları).
