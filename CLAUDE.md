@@ -3,6 +3,7 @@
 Svi App Developer'ın sitesi. Alan adı: sviapp.com (CNAME). Ana sayfa `index.html`, her uygulamanın klasörü kendi destek/gizlilik sayfalarını tutar.
 
 ## Son işlemler
+- 2026-12-24: `hafiz-kardesim/deneme/HafizKardesim.apk` eklendi (sviapp.com/hafiz-kardesim/deneme/HafizKardesim.apk): Hafız Kardeşim'in telefona doğrudan inen deneme APK'sı (derleme 83; kullanıcı onayıyla, GitHub linki giriş istediği için). Kaynak: gizli hafiz-kardesim deposunun apk dalı. Yeni sürümde aynı yola yazılır; deneme bitince kullanıcı isterse kaldırılır. `hafiz-kardesim/indir/` (reklam yönlendirmesi) ayrıdır, dokunulmadı.
 - 2026-12-19: `hatim/indir/HatimKardesim.apk` eklendi (sviapp.com/hatim/indir/HatimKardesim.apk): Hatim Kardeşim'in telefona doğrudan inen deneme APK'sı (kullanıcı GitHub linki istemedi; Firebase Spark planı APK barındırmaya izin vermiyor). Kaynak: gizli hatim-kardesim deposunun apk dalı. Yeni sürümde aynı yola yazılır.
 - 2026-12-15: `volley-clash/volley-clash.apk` eklendi (sviapp.com/volley-clash/volley-clash.apk): Volley Clash'in telefona doğrudan inen test APK'sı (64 bit Android). Kaynak: gizli volley-clash deposu, CI'nin apk dalı. Yeni sürümde aynı yola yazılır.
 - 2026-12-14: Ana sayfada Hafız Kardeşim satırına Google Play bağlantısı eklendi (com.sviapp.hafiz_kardesim, üretimde yayında).
