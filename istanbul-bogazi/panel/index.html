@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>İstanbul Boğazı · Yönetici paneli</title>
+<link rel="icon" href="/favicon.ico">
+<style>
+:root{--bg:#f3f5f7;--card:#fff;--ink:#14202b;--soft:#5a6875;--line:#dde3e8;--blue:#1d5f8a;--blue2:#e08a2c;--ok:#1c7a4b;--bad:#a83226;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0f171e;--card:#18232c;--ink:#e9eff4;--soft:#9fb0bd;--line:#2a3842;--blue:#5aa9d8;--blue2:#e9a14d;--ok:#5cc792;--bad:#f0897c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1000px;margin:0 auto;padding:16px 16px 60px}
+header button{padding:8px 11px}header{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+h1{font-size:19px;margin:0;flex:1 1 130px}h2{font-size:18px;margin:0 0 10px}
+button,input{font:inherit;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px}
+button{cursor:pointer;font-weight:600}button.ana{background:var(--blue);border-color:var(--blue);color:#fff}
+@media(prefers-color-scheme:dark){button.ana{color:#0b141a}}
+button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid var(--blue2);outline-offset:2px}
+.sekme{display:flex;gap:6px;overflow-x:auto;margin-bottom:14px}.sekme button{white-space:nowrap;padding:8px 11px}
+.sekme [aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
+.sayilar{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:16px 12px}
+.sayilar b{display:block;font-size:28px;line-height:1.15;font-variant-numeric:tabular-nums}.sayilar span,.soft{color:var(--soft);font-size:14px}
+.grafik{display:flex;align-items:flex-end;gap:2px;height:170px;border-bottom:1px solid var(--line)}
+.grafik button{flex:1;min-width:0;min-height:0;height:100%;padding:0;border:0;border-radius:0;background:none;display:flex;flex-direction:column;justify-content:flex-end}
+.grafik i{display:block;background:var(--blue)}.grafik i.y{background:var(--blue2);border-radius:3px 3px 0 0;margin-bottom:2px}.grafik i.tek{border-radius:3px 3px 0 0}
+.grafik .sec{background:color-mix(in srgb,var(--ink) 9%,transparent)}
+.eksen{display:flex;justify-content:space-between;color:var(--soft);font-size:13px;margin-top:4px}
+.anahtar{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;margin:0 0 10px}.anahtar i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px}
+.satir{border-top:1px solid var(--line);padding:12px 0}.satir:first-of-type{border-top:0}
+.ust{display:flex;justify-content:space-between;gap:10px;align-items:baseline}.ust b{overflow-wrap:anywhere}.ust strong{white-space:nowrap;font-size:14px}
+.bilgi{display:flex;flex-wrap:wrap;gap:2px 16px;color:var(--soft);font-size:14px;margin-top:3px}
+.gunler{display:flex;gap:2px;margin-top:8px;max-width:420px}.gunler i{flex:1;height:12px;border-radius:2px;background:var(--line)}.gunler i.v{background:var(--ok)}
+details{margin-top:8px}summary{cursor:pointer;min-height:36px;padding:6px 0;font-weight:600;color:var(--blue)}
+blockquote{margin:8px 0 0;padding:8px 12px;background:var(--bg);border-radius:8px;overflow-wrap:anywhere}
+.uyari{color:var(--bad);font-weight:600}.arac{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}.arac [aria-pressed=true]{border-color:var(--blue);color:var(--blue)}
+.giris{max-width:420px;margin:8vh auto}.giris input,.giris button{width:100%;margin-top:10px}h2.ya{margin:22px 0 4px;font-size:16px}label{display:block;margin-top:14px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main id="kok"><noscript>Bu sayfa için JavaScript gerekir.</noscript></main>
+<script type="module" src="panel.js"></script>
+</body>
+</html>
