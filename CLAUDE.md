@@ -3,6 +3,7 @@
 Svi App Developer'ın sitesi. Alan adı: sviapp.com (CNAME). Ana sayfa `index.html`, her uygulamanın klasörü kendi destek/gizlilik sayfalarını tutar.
 
 ## Son işlemler
+- 2026-12-28: `hafiz-kardesim/deneme/HafizKardesim.apk` derleme 87 ile değiştirildi (aynı yol; bildirim sunucusu bağlı, Hafızlık Programı yenilikleri; mağazaya gönderilmedi).
 - 2026-12-28: `hafiz-kardesim/deneme/HafizKardesim.apk` derleme 85 ile değiştirildi (aynı yol; bildirim ve menü düzenlemesi, mağazaya gönderilmedi).
 - 2026-12-27: `ultimate-street-racing/gizlilik.html` eklendi (Google Play ve App Store için gizlilik sayfası).
 - 2026-12-27: `hatim/indir/HatimKardesim.apk` (1.1.17, derleme 173) ve `hafiz-kardesim/deneme/HafizKardesim.apk` (1.0.6, derleme 84) puanlama penceresi eklenmiş deneme sürümleriyle değiştirildi (aynı yollar).
