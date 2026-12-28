@@ -3,6 +3,7 @@
 Svi App Developer'ın sitesi. Alan adı: sviapp.com (CNAME). Ana sayfa `index.html`, her uygulamanın klasörü kendi destek/gizlilik sayfalarını tutar.
 
 ## Son işlemler
+- 2026-12-28: `hafiz-kardesim/deneme/HafizKardesim.apk` derleme 85 ile değiştirildi (aynı yol; bildirim ve menü düzenlemesi, mağazaya gönderilmedi).
 - 2026-12-27: `ultimate-street-racing/gizlilik.html` eklendi (Google Play ve App Store için gizlilik sayfası).
 - 2026-12-27: `hatim/indir/HatimKardesim.apk` (1.1.17, derleme 173) ve `hafiz-kardesim/deneme/HafizKardesim.apk` (1.0.6, derleme 84) puanlama penceresi eklenmiş deneme sürümleriyle değiştirildi (aynı yollar).
 - 2026-12-25: `istanbul-bogazi/panel/` eklendi (sviapp.com/istanbul-bogazi/panel/): İstanbul Boğazı oyununun yönetici paneli (oyuncu, bölük, sıklık, şikâyet; yalnız okur). Veri Firebase `oyun-kutusu-953d6`; erişimi oyunun `kosk/firestore.rules` dosyasındaki admin() korur (candy-word deposu, bogaz-kosku dalı). Ana sayfadan bağlantı verilmez, noindex.
