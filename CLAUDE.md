@@ -3,6 +3,7 @@
 Svi App Developer'ın sitesi. Alan adı: sviapp.com (CNAME). Ana sayfa `index.html`, her uygulamanın klasörü kendi destek/gizlilik sayfalarını tutar.
 
 ## Son işlemler
+- 2026-12-31: `ultimate-street-racing/gizlilik.html` güncellendi: oyun artık Google AdMob ile yarış sonu geçiş reklamı gösteriyor (Play 16, 1.1.1); "Reklamlar" bölümü eklendi, Play veri güvenliği formuyla uyumlu.
 - 2026-12-28: `istanbul-bogazi/gizlilik/` eklendi (sviapp.com/istanbul-bogazi/gizlilik/): İstanbul Boğazı'nın Google Play ve App Store gizlilik politikası. Kaynak: candy-word deposu, bogaz-kosku dalı, `kosk/docs/gizlilik.md`; oyunun Ayarlar > Gizlilik düğmesi buraya açılır.
 - 2026-12-28: `hafiz-kardesim/deneme/HafizKardesim.apk` derleme 87 ile değiştirildi (aynı yol; bildirim sunucusu bağlı, Hafızlık Programı yenilikleri; mağazaya gönderilmedi).
 - 2026-12-28: `hafiz-kardesim/deneme/HafizKardesim.apk` derleme 85 ile değiştirildi (aynı yol; bildirim ve menü düzenlemesi, mağazaya gönderilmedi).
