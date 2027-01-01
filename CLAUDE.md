@@ -3,6 +3,7 @@
 Svi App Developer'ın sitesi. Alan adı: sviapp.com (CNAME). Ana sayfa `index.html`, her uygulamanın klasörü kendi destek/gizlilik sayfalarını tutar.
 
 ## Son işlemler
+- 2027-01-02: `bilsem-yolu/deneme/BilsemYolu.apk` eklendi (sviapp.com/bilsem-yolu/deneme/BilsemYolu.apk): Bilsem Yolu'nun telefona doğrudan inen deneme APK'sı (2.0, kod 2; 1200 yeni BİLSEM düzeyi soru, sesli; kullanıcı onayıyla). Kaynak: proje klasörü bilsem-yolu (android/build.sh). Yeni sürümde aynı yola yazılır; mağazaya gönderilmedi.
 - 2027-01-01: `hatim/indir/HatimKardesim.apk` (1.1.17, derleme 175, dal claude/cevrimici-1229) ve `hafiz-kardesim/deneme/HafizKardesim.apk` (1.0.7, derleme 90, aynı dal) yöneticiye günlük çevrimiçi sayısı eklenmiş deneme sürümleriyle değiştirildi (aynı yollar; mağazaya gönderilmedi).
 - 2026-12-31: `kung-fu-soccer/gizlilik.html` eklendi (sviapp.com/kung-fu-soccer/gizlilik.html): Kung-fu Soccer'ın Google Play gizlilik politikası. Oyun veri toplamıyor, reklam ve ağ bağlantısı yok (0.10.0); bunlar eklenirse sayfa güncellenmeli.
 - 2026-12-31: `ultimate-street-racing/gizlilik.html` güncellendi: oyun artık Google AdMob ile yarış sonu geçiş reklamı gösteriyor (Play 16, 1.1.1); "Reklamlar" bölümü eklendi, Play veri güvenliği formuyla uyumlu.
